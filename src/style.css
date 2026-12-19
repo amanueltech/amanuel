@@ -113,7 +113,8 @@ nav .nav-cta {
   display: none;
   background: none;
   color: #fff;
-  border: 0
+  border: 0;
+  cursor: pointer;
 }
 
 .hero {
@@ -970,7 +971,7 @@ nav .nav-cta {
     top: 71px;
     left: -19px;
     right: -19px;
-    background: #101722;
+    background: var(--panel);
     border-bottom: 1px solid var(--line);
     padding: 22px 20px;
     flex-direction: column;
@@ -1212,6 +1213,10 @@ html[data-theme="light"] nav a.active {
 html[data-theme="light"] nav .nav-cta {
   color: #172019;
   border-color: #cbd5c8;
+}
+
+html[data-theme="light"] .mobile-toggle {
+  color: #172019;
 }
 
 html[data-theme="light"] .theme-toggle {
