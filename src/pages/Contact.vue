@@ -51,7 +51,7 @@ async function submitForm() {
         <label>Your message<textarea v-model="form.message" rows="5" placeholder="Tell me what's on your mind..." required maxlength="3000"></textarea></label>
         <button class="button button-primary send-button" type="submit" :disabled="sending">{{ sending ? 'Sending...' : 'Send message' }} <Send :size="16" /></button>
         <p v-if="formState.text" class="form-feedback" :class="formState.type"><CheckCircle2 v-if="formState.type === 'success'" :size="16" /><AlertCircle v-else :size="16" />{{ formState.text }}</p>
-        <p class="form-hint">Email delivery requires SMTP settings in the server environment.</p>
+        <!-- <p class="form-hint">Email delivery requires SMTP settings in the server environment.</p> -->
       </form>
     </div>
   </main>
