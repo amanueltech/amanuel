@@ -1,91 +1,134 @@
-# Amanuel Nahusenay — Portfolio
+# Amanuel Nahusenay | Personal Portfolio
 
-A responsive, multi-page portfolio built with **Vue 3, Vue Router, Vite, JavaScript, Node.js, and Express**.
+A modern, responsive, multi-page personal portfolio built with Vue 3 and Vite. It showcases my projects, technical skills, background, and provides a way to get in touch.
 
-## Pages
+🌐 **Live Website:** https://amanuel-nahusenay.vercel.app
 
-- Home (`/`)
-- About (`/about`)
-- Projects (`/projects`)
-- Skills (`/skills`)
-- Contact (`/contact`)
+## ✨ Features
 
-The site includes a persistent dark/light theme switcher. The selected theme is saved in local storage.
+- Responsive design for desktop and mobile devices.
+- Multiple pages with Vue Router.
+- Dark and light themes with saved preferences.
+- Projects showcase with descriptions and technologies.
+- Dedicated skills and about pages.
+- Functional contact form with email delivery.
+- Serverless backend API.
+- Clean and simple user interface.
 
-## 1. Requirements
+## 🛠️ Technologies
 
-Install Node.js 18 or newer:
+**Frontend**
+- Vue 3
+- Vue Router
+- JavaScript
+- Vite
+- CSS
+- Lucide Icons
+
+**Backend & Services**
+- Vercel Serverless Functions
+- Resend Email API
+
+**Deployment**
+- Vercel
+- GitHub
+
+## 📄 Pages
+
+| Page | Route | Description |
+|---|---|---|
+| Home | `/` | Introduction and overview |
+| About | `/about` | Personal background |
+| Projects | `/projects` | Selected projects |
+| Skills | `/skills` | Technical skills |
+| Contact | `/contact` | Contact form and social links |
+
+## 🚀 Getting Started
+
+### Requirements
+
+- Node.js 18 or newer
+- npm
+
+Check your installed versions:
 
 ```bash
 node -v
 npm -v
 ```
 
-## 2. Install and run
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/amanueltech/amanuel.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd amanuel
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open the local address Vite prints, usually `http://localhost:5173`.
+Open the local URL provided by Vite.
 
-Run the API in another terminal:
+## 📧 Contact Form Configuration
 
-```bash
-npm run server
+The contact form uses Resend for email delivery through a Vercel serverless function.
+
+Configure these environment variables in your Vercel project settings:
+
+```env
+RESEND_API_KEY=your_resend_api_key
+CONTACT_TO=your_email@example.com
+CONTACT_FROM=your_verified_sender@example.com
 ```
 
-## 3. Production
+Make sure your sender domain is verified with Resend.
+
+Never commit private API keys or credentials to GitHub.
+
+## 📦 Build
+
+To create a production build:
 
 ```bash
 npm run build
-npm start
 ```
 
-The Express server serves the built Vue app and the `/api/contact` endpoint.
+The generated files will be available in the `dist/` directory.
 
-## 4. Enable contact-form email
+## ☁️ Deployment
 
-Copy `.env.example` to `.env` and add SMTP credentials:
+The project is deployed on Vercel.
 
-```env
-PORT=3000
-SMTP_HOST=
-SMTP_PORT=587
-SMTP_SECURE=false
-SMTP_USER=
-SMTP_PASS=
-CONTACT_TO=
-CONTACT_FROM=
-```
+- Frontend: Vercel
+- Backend: Vercel Serverless Functions
+- Email delivery: Resend
 
-Keep `.env` private. Never commit it to GitHub. Without SMTP settings, the site still works, but the form cannot deliver email.
+Push changes to the connected GitHub repository to trigger a new deployment automatically.
 
-## 5. Personalize
-
-Update details in the relevant page under `src/pages/`:
-
-- Replace the generic LinkedIn link in `Contact.vue` with your actual profile.
-- Check project descriptions and technology lists so they accurately reflect each project's current state.
-- Update social links and contact details as needed.
-
-## 6. Deployment
-
-For a single-service Node host:
-
-- Build command: `npm install && npm run build`
-- Start command: `npm start`
-
-For Vercel, deploy the Vue frontend as a Vite app and move the contact endpoint to a Vercel serverless function or a separate API host. The included Express server is intended for a persistent Node host.
-
-## Structure
+## 📁 Project Structure
 
 ```text
-amanuel-portfolio/
+amanuel/
+├── api/
+│   ├── contact.js
+│   └── health.js
 ├── public/
-├── server/
-│   └── index.js
 ├── src/
 │   ├── pages/
 │   │   ├── Home.vue
@@ -98,6 +141,18 @@ amanuel-portfolio/
 │   ├── router.js
 │   └── style.css
 ├── package.json
+├── package-lock.json
 ├── vite.config.js
 └── README.md
 ```
+
+## 👨‍💻 Author
+
+**Amanuel Nahusenay**
+
+- GitHub: https://github.com/amanueltech
+- Portfolio: https://amanuel-nahusenay.vercel.app
+
+---
+
+⭐ Thanks for visiting my repository!
