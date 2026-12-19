@@ -14,7 +14,7 @@ async function submitForm() {
   sending.value = true
   formState.value = { type: '', text: '' }
   try {
-    const response = await fetch('/api/contact', {
+    const response = await fetch('https://amanuel-6d2s.onrender.com/api/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(form.value)
